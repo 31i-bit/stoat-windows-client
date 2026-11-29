@@ -15,6 +15,14 @@ Die Builds #163 und #164 sind getrennte Quellcode-Stände. Sie bleiben zur Nachv
 
 Builds #163 and #164 are distinct source snapshots, retained for traceability. For current releases, use the matching source package linked from that release.
 
+## Community Edition v1.0.1
+
+| Build | Quellcode / Source | SHA-256 |
+| --- | --- | --- |
+| #170 | [stoat-community-v1.0.1-build170-source.zip](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.0.1/stoat-community-v1.0.1-build170-source.zip) | [Prüfsumme / Checksum](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.0.1/stoat-community-v1.0.1-build170-source.zip.sha256) |
+
+[Release v1.0.1](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.0.1) · [Quellcode- und Buildhinweise / Source and build notes](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.0.1/RELEASE-SOURCE.txt)
+
 ## Weitere Versionen / Other versions
 
 Das Quellcodepaket einer neuen öffentlichen Version wird beim jeweiligen Release bereitgestellt und anschließend hier ergänzt.
