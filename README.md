@@ -5,7 +5,7 @@ by 31i-bit
 
 ## ⬇️ WINDOWS DOWNLOAD / WINDOWS HERUNTERLADEN
 
-### [⬇️ WINDOWS-INSTALLER HERUNTERLADEN – VERSION 1.0.0 (.EXE)](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.0.0/community-setup-win-x64.exe)
+### [⬇️ WINDOWS-INSTALLER HERUNTERLADEN – VERSION 1.0.1 (.EXE)](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.0.1/community-setup-win-x64.exe)
 
 **Windows 10/11 · 64 Bit (x64)**
 
@@ -13,7 +13,7 @@ by 31i-bit
 
 **English:** Download, install, enter your server address once, and get started. No GitHub account required.
 
-[Weitere Downloads: Portable ZIP, Quellcode und Prüfsumme / Other downloads: Portable ZIP, source code and checksum](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.0.0)
+[Weitere Downloads: Portable ZIP, Quellcode und Prüfsumme / Other downloads: Portable ZIP, source code and checksum](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.0.1)
 
 [Quellcodearchiv früherer Versionen / Source archive for previous versions](source-archive/README.md)
 
