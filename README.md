@@ -21,18 +21,27 @@ by 31i-bit
 
 ## Deutsch 🇩🇪
 
-Die Community Edition für Stoat ist ein unabhängiger Open-Source-Desktop-Client für Windows, der sowohl offizielle als auch private Stoat-Instanzen unterstützt.
+Die Community Edition für Stoat (CE Client) ist ein unabhängiger, kostenloser und quelloffener Desktop-Client, der die Nutzung von Stoat unter Windows komfortabler, flexibler und zuverlässiger macht. Ob offizieller Dienst oder private Instanz: Der CE Client bewahrt die vertraute Bedienung und ergänzt sie um zusätzliche Desktop-Funktionen und Verbesserungen.
 
-**Die zusätzlichen Funktionen stehen allen Nutzern zur Verfügung!**
+### Funktionen und Verbesserungen
 
-- Serverwechsel direkt im Client – keine BAT-Dateien und kein `--force-server` nötig
-- Globale, konfigurierbare Hotkeys
-- Optionales Push-to-Talk (PTT), auch für Spiele
-- Optionaler Eingabe-Helper für Spiele mit eingeschränkter Tastaturerfassung
-- Benutzerfreundlicher Windows-Installer
-- Integrierte Updatefunktion
+- **Offizielle und private Server:** Wechsle direkt im Client zwischen dem offiziellen Stoat-Dienst und deiner eigenen Instanz. Keine BAT-Dateien oder Startparameter nötig.
+- **Zuverlässigerer Clientstart:** Verbesserungen beim Start reduzieren das Auftreten schwarzer oder leerer Fenster bei privaten Stoat-Instanzen.
+- **Push-to-Talk:** Steuere dein Mikrofon mit einer frei wählbaren Taste und gut sichtbaren Statusanzeigen.
+- **Optionaler PTT-Helfer:** Für bestimmte Spiele, bei denen die normale Tastaturerfassung eingeschränkt ist, etwa durch Anti-Cheat-Systeme, steht ein optionaler Helfer zur Verfügung.
+- **Globale Hotkeys:** Steuere Mikrofon, Stummschaltung der Audioausgabe, Sprachverbindung und Clientfenster auch dann, wenn der Client nicht im Vordergrund ist.
+- **Sprachkanäle:** Betritt Sprachkanäle bequem per Doppelklick.
+- **Bildschirmfreigabe:** Brich eine Bildschirmfreigabe ab, ohne dass dabei unnötige Fehlerdialoge erscheinen.
+- **Desktop-Benachrichtigungen:** Erhalte Nachrichten über das Windows-Benachrichtigungssystem, ohne zusätzliches Web-Push auf deinem Server konfigurieren zu müssen.
+- **Mehrsprachigkeit:** Die zusätzlichen Desktop-Funktionen und der Installer stehen in mehreren Sprachen zur Verfügung.
+- **Flexible Installation:** Wähle zwischen Standardinstallation, benutzerdefinierter Installation und einer portablen ZIP-Version.
+- **Integrierte Updates:** Halte den Client über seine eigene Updatefunktion aktuell.
 
-**Unser Ziel:** Die bestehende Stoat-Plattform durch zusätzlichen Bedienkomfort und erweiterte Desktop-Funktionen ergänzen.
+### Keine Serveränderungen erforderlich
+
+Alle zusätzlichen Desktop-Funktionen sind direkt im CE Client integriert und arbeiten unabhängig vom Server-Backend. Deine bestehende Stoat-Installation bleibt unverändert; zusätzliche Serverkomponenten sind nicht erforderlich.
+
+Windows 10 und 11 (64 Bit). Eine Linux-Version ist in Vorbereitung.
 
 ### Optionaler PTT-Helfer
 
@@ -49,18 +58,27 @@ Die Community Edition für Stoat ist ein unabhängiges Community-Projekt von 31i
 
 ## English 🇬🇧
 
-Community Edition for Stoat is an independent, open-source Windows desktop client supporting both official and self-hosted Stoat instances.
+Community Edition for Stoat (CE Client) is an independent, free and open-source desktop client designed to make using Stoat on Windows more comfortable, flexible and reliable. Whether you use the official service or your own private instance, the CE Client preserves the familiar experience while adding desktop features and usability improvements.
 
-**All additional features work with both!**
+### Features and improvements
 
-- Switch servers directly in the client – no BAT files or `--force-server` workarounds
-- Configurable global hotkeys
-- Optional push-to-talk (PTT), including gaming support
-- Optional input helper for games with restricted keyboard input
-- User-friendly Windows installer
-- Built-in updater
+- **Official and private servers:** Switch between the official Stoat service and your own instance directly in the client. No batch files or launch arguments needed.
+- **Improved startup reliability:** Startup improvements reduce the occurrence of black or blank windows when connecting to self-hosted Stoat instances.
+- **Push-to-Talk:** Control your microphone with a freely configurable key and clearly visible status indicators.
+- **Optional PTT helper:** An optional helper is available for certain games where standard keyboard input capture is restricted, for example by anti-cheat systems.
+- **Global hotkeys:** Control your microphone, deafen status, voice connection and client window even when the client is not in focus.
+- **Voice channel navigation:** Join voice channels with a simple double-click.
+- **Screen sharing:** Cancel screen sharing without unnecessary error dialogs.
+- **Desktop notifications:** Receive message notifications through Windows without additional web push configuration on your server.
+- **Multilingual interface:** Additional desktop features and the installer are available in multiple languages.
+- **Flexible installation:** Choose between standard installation, custom installation and a portable ZIP distribution.
+- **Integrated updates:** Keep the client up to date through its own update mechanism.
 
-**Our goal:** To complement the existing Stoat platform with improved usability and additional desktop features.
+### No server modifications required
+
+All additional desktop features are integrated directly into the CE Client and operate independently of the server backend. Your existing Stoat installation remains unchanged; no additional server components are required.
+
+Windows 10 and 11 (64-bit). A Linux version is in preparation.
 
 ### Optional PTT helper
 
