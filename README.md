@@ -15,6 +15,8 @@ by 31i-bit
 
 [Weitere Downloads: Portable ZIP, Quellcode und Prüfsumme / Other downloads: Portable ZIP, source code and checksum](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.0.0)
 
+[Quellcodearchiv früherer Versionen / Source archive for previous versions](source-archive/README.md)
+
 ---
 
 ## Deutsch 🇩🇪
