@@ -23,6 +23,8 @@ by 31i-bit
 
 Die Community Edition für Stoat (CE Client) ist ein unabhängiger, kostenloser und quelloffener Desktop-Client, der die Nutzung von Stoat unter Windows komfortabler, flexibler und zuverlässiger macht. Ob offizieller Dienst oder private Instanz: Der CE Client bewahrt die vertraute Bedienung und ergänzt sie um zusätzliche Desktop-Funktionen und Verbesserungen.
 
+Unser Projekt richtet sich in erster Linie an Gaming-Gilden, kleinere Clans, Freundeskreise und private Gemeinschaften, die Wert auf Datenschutz, Sicherheit und die Kontrolle über ihre eigene Kommunikationsinfrastruktur legen. Unser Ziel ist es, private Stoat-Instanzen unter Windows ebenso komfortabel nutzbar zu machen wie den offiziellen Stoat-Dienst. Ob zu Hause, auf einem gemieteten Server oder bei einem Hosting-Anbieter: Der CE Client steht allen Nutzern kostenlos zur Verfügung.
+
 ### Funktionen und Verbesserungen
 
 - **Offizielle und private Server:** Wechsle direkt im Client zwischen dem offiziellen Stoat-Dienst und deiner eigenen Instanz. Keine BAT-Dateien oder Startparameter nötig.
@@ -39,7 +41,7 @@ Die Community Edition für Stoat (CE Client) ist ein unabhängiger, kostenloser 
 
 ### Keine Serveränderungen erforderlich
 
-Alle zusätzlichen Desktop-Funktionen sind direkt im CE Client integriert und arbeiten unabhängig vom Server-Backend. Deine bestehende Stoat-Installation bleibt unverändert; zusätzliche Serverkomponenten sind nicht erforderlich.
+Alle zusätzlichen Desktop-Funktionen sind direkt im CE Client integriert und arbeiten unabhängig vom Server-Backend. Das vom jeweiligen Server bereitgestellte Web-Frontend bleibt unverändert. Änderungen am Server-Backend oder zusätzliche Serverkomponenten sind nicht erforderlich.
 
 Windows 10 und 11 (64 Bit). Eine Linux-Version ist in Vorbereitung.
 
@@ -60,6 +62,8 @@ Die Community Edition für Stoat ist ein unabhängiges Community-Projekt von 31i
 
 Community Edition for Stoat (CE Client) is an independent, free and open-source desktop client designed to make using Stoat on Windows more comfortable, flexible and reliable. Whether you use the official service or your own private instance, the CE Client preserves the familiar experience while adding desktop features and usability improvements.
 
+Our project is designed primarily for gaming guilds, smaller clans, groups of friends and private communities that value privacy, security and control over their own communication infrastructure. Our goal is to make private Stoat instances as convenient to use on Windows as the official Stoat service. Whether hosted at home, on a rented server or by a hosting provider, the CE Client is available to everyone free of charge.
+
 ### Features and improvements
 
 - **Official and private servers:** Switch between the official Stoat service and your own instance directly in the client. No batch files or launch arguments needed.
@@ -76,7 +80,7 @@ Community Edition for Stoat (CE Client) is an independent, free and open-source 
 
 ### No server modifications required
 
-All additional desktop features are integrated directly into the CE Client and operate independently of the server backend. Your existing Stoat installation remains unchanged; no additional server components are required.
+All additional desktop features are integrated directly into the CE Client and operate independently of the server backend. The web frontend provided by the respective server remains unchanged. No modifications to the server backend or additional server components are required.
 
 Windows 10 and 11 (64-bit). A Linux version is in preparation.
 
