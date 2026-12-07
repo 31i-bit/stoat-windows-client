@@ -5,7 +5,9 @@ by 31i-bit
 
 ## ⬇️ WINDOWS DOWNLOAD / WINDOWS HERUNTERLADEN
 
-### [⬇️ WINDOWS-INSTALLER HERUNTERLADEN – VERSION 1.0.1 (.EXE)](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.0.1/community-setup-win-x64.exe)
+### [⬇️ WINDOWS-INSTALLER / LATEST WINDOWS INSTALLER (.EXE)](https://github.com/31i-bit/stoat-windows-client/releases/latest/download/community-setup-win-x64.exe)
+
+**CE 1.1.0 – Build #205: release in preparation / Veröffentlichung in Vorbereitung.**
 
 **Windows 10/11 · 64 Bit (x64)**
 
@@ -13,7 +15,7 @@ by 31i-bit
 
 **English:** Download, install, enter your server address once, and get started. No GitHub account required.
 
-[Weitere Downloads: Portable ZIP, Quellcode und Prüfsumme / Other downloads: Portable ZIP, source code and checksum](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.0.1)
+[Weitere Downloads: Portable ZIP, Quellcode und Prüfsumme / Other downloads: Portable ZIP, source code and checksum](https://github.com/31i-bit/stoat-windows-client/releases/latest)
 
 [Quellcodearchiv früherer Versionen / Source archive for previous versions](source-archive/README.md)
 
@@ -21,18 +23,23 @@ by 31i-bit
 
 ## Deutsch 🇩🇪
 
+**Neue technische Basis in CE 1.1.0:** Stoat Desktop 1.6.0, Electron 45.5.0 und Chromium 156.0.8078.109. Gegenüber Stoat Desktop 1.6.0 (Electron 44.6.0 / Chromium 152.0.7977.130) sind das eine Electron- und vier Chromium-Hauptversionen mehr.
+
 Die Community Edition für Stoat (CE Client) ist ein unabhängiger, kostenloser und quelloffener Desktop-Client, der die Nutzung von Stoat unter Windows komfortabler, flexibler und zuverlässiger macht. Ob offizieller Dienst oder private Instanz: Der CE Client bewahrt die vertraute Bedienung und ergänzt sie um zusätzliche Desktop-Funktionen und Verbesserungen.
 
 Unser Projekt richtet sich in erster Linie an Gaming-Gilden, kleinere Clans, Freundeskreise und private Gemeinschaften, die Wert auf Datenschutz, Sicherheit und die Kontrolle über ihre eigene Kommunikationsinfrastruktur legen. Unser Ziel ist es, private Stoat-Instanzen unter Windows ebenso komfortabel nutzbar zu machen wie den offiziellen Stoat-Dienst. Ob zu Hause, auf einem gemieteten Server oder bei einem Hosting-Anbieter: Der CE Client steht allen Nutzern kostenlos zur Verfügung.
 
-### Funktionen und Verbesserungen
+### Funktionen und Verbesserungen in CE 1.1.0
 
 - **Offizielle und private Server:** Wechsle direkt im Client zwischen dem offiziellen Stoat-Dienst und deiner eigenen Instanz. Keine BAT-Dateien oder Startparameter nötig.
 - **Zuverlässigerer Clientstart:** Verbesserungen beim Start reduzieren das Auftreten schwarzer oder leerer Fenster bei privaten Stoat-Instanzen.
-- **Push-to-Talk:** Steuere dein Mikrofon mit einer frei wählbaren Taste und gut sichtbaren Statusanzeigen.
+- **Push-to-Talk:** Steuere dein Mikrofon mit einer oder zwei frei wählbaren Tastatur- oder Maustasten und gut sichtbaren Statusanzeigen. Konflikte mit globalen Hotkeys werden geprüft.
 - **Optionaler PTT-Helfer:** Für bestimmte Spiele, bei denen die normale Tastaturerfassung eingeschränkt ist, etwa durch Anti-Cheat-Systeme, steht ein optionaler Helfer zur Verfügung.
 - **Globale Hotkeys:** Steuere Mikrofon, Stummschaltung der Audioausgabe, Sprachverbindung und Clientfenster auch dann, wenn der Client nicht im Vordergrund ist.
-- **Sprachkanäle:** Betritt Sprachkanäle bequem per Doppelklick.
+- **Sprachkanäle:** Doppelklick zum Beitreten als Kompatibilitätsfunktion für ältere for-web-Versionen; ab for-web 0.18.0 steht diese Funktion auch nativ zur Verfügung.
+- **Videocodecs:** Wählbare Hardwarekodierung mit H.264/H.265 und Softwarealternativen, abhängig von Hardware, Treibern und Gegenstelle.
+- **Simulcast:** Optional abschaltbar, um Ressourcen zu sparen.
+- **Echtes Video-Vollbild:** Video und Bildschirmübertragungen im echten Vollbild betrachten.
 - **Bildschirmfreigabe:** Brich eine Bildschirmfreigabe ab, ohne dass dabei unnötige Fehlerdialoge erscheinen.
 - **Desktop-Benachrichtigungen:** Erhalte Nachrichten über das Windows-Benachrichtigungssystem, ohne zusätzliches Web-Push auf deinem Server konfigurieren zu müssen.
 - **Mehrsprachigkeit:** Die zusätzlichen Desktop-Funktionen und der Installer stehen in mehreren Sprachen zur Verfügung.
@@ -60,18 +67,23 @@ Die Community Edition für Stoat ist ein unabhängiges Community-Projekt von 31i
 
 ## English 🇬🇧
 
+**New technical foundation in CE 1.1.0:** Stoat Desktop 1.6.0, Electron 45.5.0 and Chromium 156.0.8078.109. Compared with Stoat Desktop 1.6.0 (Electron 44.6.0 / Chromium 152.0.7977.130), this is one newer Electron major version and four newer Chromium major versions.
+
 Community Edition for Stoat (CE Client) is an independent, free and open-source desktop client designed to make using Stoat on Windows more comfortable, flexible and reliable. Whether you use the official service or your own private instance, the CE Client preserves the familiar experience while adding desktop features and usability improvements.
 
 Our project is designed primarily for gaming guilds, smaller clans, groups of friends and private communities that value privacy, security and control over their own communication infrastructure. Our goal is to make private Stoat instances as convenient to use on Windows as the official Stoat service. Whether hosted at home, on a rented server or by a hosting provider, the CE Client is available to everyone free of charge.
 
-### Features and improvements
+### Features and improvements in CE 1.1.0
 
 - **Official and private servers:** Switch between the official Stoat service and your own instance directly in the client. No batch files or launch arguments needed.
 - **Improved startup reliability:** Startup improvements reduce the occurrence of black or blank windows when connecting to self-hosted Stoat instances.
-- **Push-to-Talk:** Control your microphone with a freely configurable key and clearly visible status indicators.
+- **Push-to-Talk:** Control your microphone with one or two configurable keyboard or mouse buttons and clearly visible status indicators. Conflicts with global hotkeys are checked.
 - **Optional PTT helper:** An optional helper is available for certain games where standard keyboard input capture is restricted, for example by anti-cheat systems.
 - **Global hotkeys:** Control your microphone, deafen status, voice connection and client window even when the client is not in focus.
-- **Voice channel navigation:** Join voice channels with a simple double-click.
+- **Voice channel navigation:** Double-click to join as a compatibility feature for older for-web versions; for-web 0.18.0 and newer also offer this natively.
+- **Video codecs:** Selectable H.264/H.265 hardware encoding and software alternatives, depending on hardware, drivers and peer compatibility.
+- **Simulcast:** Can be disabled to reduce resource usage.
+- **True video fullscreen:** View video and screen sharing in true fullscreen.
 - **Screen sharing:** Cancel screen sharing without unnecessary error dialogs.
 - **Desktop notifications:** Receive message notifications through Windows without additional web push configuration on your server.
 - **Multilingual interface:** Additional desktop features and the installer are available in multiple languages.
