@@ -7,7 +7,7 @@ by 31i-bit
 
 ### [⬇️ WINDOWS-INSTALLER / LATEST WINDOWS INSTALLER (.EXE)](https://github.com/31i-bit/stoat-windows-client/releases/latest/download/community-setup-win-x64.exe)
 
-**CE 1.1.0 – Build #205: release in preparation / Veröffentlichung in Vorbereitung.**
+**CE 1.1.0 – Build #205: stable release / stabile Veröffentlichung.**
 
 **Windows 10/11 · 64 Bit (x64)**
 
