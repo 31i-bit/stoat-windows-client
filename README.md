@@ -58,7 +58,7 @@ Der CE Client bietet einen separaten, optionalen PTT-Helfer, um Tastatureingaben
 
 ### Windows-Sicherheit
 
-Microsoft hat nach der bisherigen Rückmeldung keine grundsätzlichen Einwände gegen die Verwendung eines solchen Hilfsprogramms geäußert. Eine einzelne Erkennung durch Windows Defender wurde Microsoft zur Überprüfung vorgelegt. Abhängig von den Sicherheitseinstellungen können weiterhin Warnmeldungen auftreten. Dies stellt keine allgemeine Sicherheitsfreigabe durch Microsoft dar.
+Microsoft hat nach der bisherigen Rückmeldung keine grundsätzlichen Einwände gegen die Verwendung eines solchen Hilfsprogramms geäußert. Eine einzelne Erkennung durch Windows Defender wurde Microsoft zur Überprüfung vorgelegt. Abhängig von den Sicherheitseinstellungen können weiterhin vereinzelt Warnmeldungen auftreten.
 
 ### Über das Projekt
 
@@ -102,7 +102,7 @@ The CE Client includes a separate, optional PTT helper designed to reliably capt
 
 ### Windows security
 
-Based on the feedback received so far, Microsoft has raised no fundamental objections to the use of such a helper. An individual Windows Defender detection has been submitted to Microsoft for review. Depending on security settings, warnings may still occur. This does not constitute a general security approval by Microsoft.
+Based on the feedback received so far, Microsoft has raised no fundamental objections to the use of such a helper. An individual Windows Defender detection has been submitted to Microsoft for review. Depending on security settings, warnings may still occur.
 
 ### About the project
 
