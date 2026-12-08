@@ -133,7 +133,10 @@ Community Edition for Stoat is an independent community project by 31i-bit and i
 
 ![Windows installer](images/installer.png)
 
-### System Tray Icon / Funktionen
+### System Tray Icon / Functions
 
 ![Windows installer](images/Systray&Functions.png)
   
+### System Tray Icon / Codecs
+
+![Windows installer](images/video-codecs.png)
