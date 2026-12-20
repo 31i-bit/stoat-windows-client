@@ -1,4 +1,4 @@
-# 🐈‍⬛ Community Edition für Stoat
+# 🐈‍⬛ Stoat CE
 by 31i-bit
 
 **One client. Your server.**
@@ -7,7 +7,7 @@ by 31i-bit
 
 ### [⬇️ WINDOWS-INSTALLER / LATEST WINDOWS INSTALLER (.EXE)](https://github.com/31i-bit/stoat-windows-client/releases/latest/download/community-setup-win-x64.exe)
 
-**CE 1.1.0 – Build #205: stable release / stabile Veröffentlichung.**
+**[Stoat CE 1.2.0 · Build #242](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.2.0) · Stabile Version / Stable release**
 
 **Windows 10/11 · 64 Bit (x64)**
 
@@ -23,17 +23,21 @@ by 31i-bit
 
 ## Deutsch 🇩🇪
 
-**Neue technische Basis in CE 1.1.0:** Stoat Desktop 1.6.0, Electron 45.5.0 und Chromium 156.0.8078.109. Gegenüber Stoat Desktop 1.6.0 (Electron 44.6.0 / Chromium 152.0.7977.130) sind das eine Electron- und vier Chromium-Hauptversionen mehr.
+**Neu in Stoat CE 1.2.0** · Der Client startet schneller und wechselt flüssiger zwischen offiziellen und privaten Servern. Im Hintergrund gibt es weniger regelmäßige Abfragen. Die Videodiagnose läuft nur bei aktiven Streams.
+
+Stoat CE übernimmt ausgewählte Änderungen aus Stoat Desktop 1.7.0 und nutzt Electron 45.8.2 mit Chromium 156.0.8078.159.
 
 Die Community Edition für Stoat (CE Client) ist ein unabhängiger, kostenloser und quelloffener Desktop-Client, der die Nutzung von Stoat unter Windows komfortabler, flexibler und zuverlässiger macht. Ob offizieller Dienst oder private Instanz: Der CE Client bewahrt die vertraute Bedienung und ergänzt sie um zusätzliche Desktop-Funktionen und Verbesserungen.
 
 Unser Projekt richtet sich in erster Linie an Gaming-Gilden, kleinere Clans, Freundeskreise und private Gemeinschaften, die Wert auf Datenschutz, Sicherheit und die Kontrolle über ihre eigene Kommunikationsinfrastruktur legen. Unser Ziel ist es, private Stoat-Instanzen unter Windows ebenso komfortabel nutzbar zu machen wie den offiziellen Stoat-Dienst. Ob zu Hause, auf einem gemieteten Server oder bei einem Hosting-Anbieter: Der CE Client steht allen Nutzern kostenlos zur Verfügung.
 
-### Funktionen und Verbesserungen in CE 1.1.0
+### Funktionen und Verbesserungen in Stoat CE
 
 - **Offizielle und private Server:** Wechsle direkt im Client zwischen dem offiziellen Stoat-Dienst und deiner eigenen Instanz. Keine BAT-Dateien oder Startparameter nötig.
 - **Zuverlässigerer Clientstart:** Verbesserungen beim Start reduzieren das Auftreten schwarzer oder leerer Fenster bei privaten Stoat-Instanzen.
-- **Push-to-Talk:** Steuere dein Mikrofon mit einer oder zwei frei wählbaren Tastatur- oder Maustasten und gut sichtbaren Statusanzeigen. Konflikte mit globalen Hotkeys werden geprüft.
+- **Push-to-Talk und Push-to-Mute:** Halte eine Taste gedrückt, um zu sprechen oder dein Mikrofon vorübergehend stummzuschalten. Die Freigabeverzögerung lässt sich von 0 bis 500 ms einstellen.
+- **Sprachsteuerung:** Stoat CE erkennt die for-web-Version deines Servers. Ab 0.19.0 kannst du zwischen der CE-Steuerung und der integrierten Stoat-Steuerung wählen. Es ist immer nur eine aktiv. Auf älteren Versionen steht die CE-Steuerung zur Verfügung.
+- **Anmeldung und Diagnose:** Du kannst die E-Mail-Adresse pro Server speichern, ohne das Passwort zu speichern. Über das Tray-Menü kannst du den Cache leeren und lokale Protokolle öffnen oder löschen.
 - **Optionaler PTT-Helfer:** Für bestimmte Spiele, bei denen die normale Tastaturerfassung eingeschränkt ist, etwa durch Anti-Cheat-Systeme, steht ein optionaler Helfer zur Verfügung.
 - **Globale Hotkeys:** Steuere Mikrofon, Stummschaltung der Audioausgabe, Sprachverbindung und Clientfenster auch dann, wenn der Client nicht im Vordergrund ist.
 - **Sprachkanäle:** Doppelklick zum Beitreten als Kompatibilitätsfunktion für ältere for-web-Versionen; ab for-web 0.18.0 steht diese Funktion auch nativ zur Verfügung.
@@ -54,7 +58,7 @@ Windows 10 und 11 (64 Bit). Eine Linux-Version ist in Vorbereitung.
 
 ### Optionaler PTT-Helfer
 
-Der CE Client bietet einen separaten, optionalen PTT-Helfer, um Tastatureingaben auch in Spielen mit besonderen Anforderungen an die Eingabeerfassung zuverlässig zu erkennen. Er wird nur bei ausdrücklicher Aktivierung gestartet und kann erhöhte Windows-Berechtigungen benötigen. Der CE Client ist auch ohne Helper vollständig nutzbar.
+Der CE Client bietet einen separaten, optionalen PTT-Helfer, um Tastatureingaben auch in Spielen mit besonderen Anforderungen an die Eingabeerfassung zuverlässig zu erkennen. Er läuft nur, wenn du ihn ausdrücklich aktivierst und PTT oder PTM nutzt, und kann erhöhte Windows-Berechtigungen benötigen. Der CE Client ist auch ohne Helper vollständig nutzbar.
 
 ### Windows-Sicherheit
 
@@ -67,17 +71,21 @@ Die Community Edition für Stoat ist ein unabhängiges Community-Projekt von 31i
 
 ## English 🇬🇧
 
-**New technical foundation in CE 1.1.0:** Stoat Desktop 1.6.0, Electron 45.5.0 and Chromium 156.0.8078.109. Compared with Stoat Desktop 1.6.0 (Electron 44.6.0 / Chromium 152.0.7977.130), this is one newer Electron major version and four newer Chromium major versions.
+**New in Stoat CE 1.2.0** · The client starts faster and switches more smoothly between official and self-hosted servers. It polls less often in the background and runs video diagnostics only during active streams.
+
+Stoat CE incorporates selected changes from Stoat Desktop 1.7.0 and uses Electron 45.8.2 with Chromium 156.0.8078.159.
 
 Community Edition for Stoat (CE Client) is an independent, free and open-source desktop client designed to make using Stoat on Windows more comfortable, flexible and reliable. Whether you use the official service or your own private instance, the CE Client preserves the familiar experience while adding desktop features and usability improvements.
 
 Our project is designed primarily for gaming guilds, smaller clans, groups of friends and private communities that value privacy, security and control over their own communication infrastructure. Our goal is to make private Stoat instances as convenient to use on Windows as the official Stoat service. Whether hosted at home, on a rented server or by a hosting provider, the CE Client is available to everyone free of charge.
 
-### Features and improvements in CE 1.1.0
+### Features and improvements in Stoat CE
 
 - **Official and private servers:** Switch between the official Stoat service and your own instance directly in the client. No batch files or launch arguments needed.
 - **Improved startup reliability:** Startup improvements reduce the occurrence of black or blank windows when connecting to self-hosted Stoat instances.
-- **Push-to-Talk:** Control your microphone with one or two configurable keyboard or mouse buttons and clearly visible status indicators. Conflicts with global hotkeys are checked.
+- **Push-to-Talk and Push-to-Mute:** Hold a key to speak or temporarily mute your microphone. You can set the release delay from 0 to 500 ms.
+- **Voice controls:** Stoat CE detects your server’s for-web version. With 0.19.0 or later, you can choose between CE and native Stoat controls. Only one can be active at a time. CE controls also work with older versions.
+- **Sign-in and diagnostics:** You can save your email address separately for each server without saving your password. Use the system tray menu to clear the cache and open or delete local logs.
 - **Optional PTT helper:** An optional helper is available for certain games where standard keyboard input capture is restricted, for example by anti-cheat systems.
 - **Global hotkeys:** Control your microphone, deafen status, voice connection and client window even when the client is not in focus.
 - **Voice channel navigation:** Double-click to join as a compatibility feature for older for-web versions; for-web 0.18.0 and newer also offer this natively.
@@ -98,7 +106,7 @@ Windows 10 and 11 (64-bit). A Linux version is in preparation.
 
 ### Optional PTT helper
 
-The CE Client includes a separate, optional PTT helper designed to reliably capture keyboard input in games with special input capture requirements. It starts only when explicitly enabled and may require elevated Windows permissions. The CE Client remains fully usable without the helper.
+The CE Client includes a separate, optional PTT helper designed to reliably capture keyboard input in games with special input capture requirements. It runs only when explicitly enabled and needed for PTT or PTM. It may require elevated Windows permissions. The CE Client remains fully usable without the helper.
 
 ### Windows security
 
