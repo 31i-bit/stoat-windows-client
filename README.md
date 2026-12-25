@@ -7,7 +7,7 @@ by 31i-bit
 
 ### [⬇️ WINDOWS-INSTALLER / LATEST WINDOWS INSTALLER (.EXE)](https://github.com/31i-bit/stoat-windows-client/releases/latest/download/community-setup-win-x64.exe)
 
-**[Stoat CE 1.2.0 · Build #242](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.2.0) · Stabile Version / Stable release**
+**[Stoat CE 1.2.1 · Build #257](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.2.1) · Stabile Version / Stable release**
 
 **Windows 10/11 · 64 Bit (x64)**
 
@@ -21,9 +21,11 @@ by 31i-bit
 
 ---
 
+[Versionsgeschichte](https://31i-bit.github.io/stoat-community-client/#history) · [Version history](https://31i-bit.github.io/stoat-community-client/en/#history)
+
 ## Deutsch 🇩🇪
 
-**Neu in Stoat CE 1.2.0** · Der Client startet schneller und wechselt flüssiger zwischen offiziellen und privaten Servern. Im Hintergrund gibt es weniger regelmäßige Abfragen. Die Videodiagnose läuft nur bei aktiven Streams.
+**Neu in Stoat CE 1.2.1** · Auch nach dem erneuten Beitritt zum Sprachkanal reagieren die Hotkeys für Mikrofon und Kopfhörer zuverlässiger. Push-to-Talk und Push-to-Mute beachten die gewählten Zusatztasten. In den neuen CE-Einstellungen kannst du die leisen Schaltertöne abschalten.
 
 Stoat CE übernimmt ausgewählte Änderungen aus Stoat Desktop 1.7.0 und nutzt Electron 45.8.2 mit Chromium 156.0.8078.159.
 
@@ -37,7 +39,7 @@ Unser Projekt richtet sich in erster Linie an Gaming-Gilden, kleinere Clans, Fre
 - **Zuverlässigerer Clientstart:** Verbesserungen beim Start reduzieren das Auftreten schwarzer oder leerer Fenster bei privaten Stoat-Instanzen.
 - **Push-to-Talk und Push-to-Mute:** Halte eine Taste gedrückt, um zu sprechen oder dein Mikrofon vorübergehend stummzuschalten. Die Freigabeverzögerung lässt sich von 0 bis 500 ms einstellen.
 - **Sprachsteuerung:** Stoat CE erkennt die for-web-Version deines Servers. Ab 0.19.0 kannst du zwischen der CE-Steuerung und der integrierten Stoat-Steuerung wählen. Es ist immer nur eine aktiv. Auf älteren Versionen steht die CE-Steuerung zur Verfügung.
-- **Anmeldung und Diagnose:** Du kannst die E-Mail-Adresse pro Server speichern, ohne das Passwort zu speichern. Über das Tray-Menü kannst du den Cache leeren und lokale Protokolle öffnen oder löschen.
+- **Anmeldung und Diagnose:** Du kannst die E-Mail-Adresse pro Server speichern, ohne das Passwort zu speichern. In den CE-Einstellungen im Tray-Menü kannst du den Cache leeren und lokale Protokolle öffnen oder löschen.
 - **Optionaler PTT-Helfer:** Für bestimmte Spiele, bei denen die normale Tastaturerfassung eingeschränkt ist, etwa durch Anti-Cheat-Systeme, steht ein optionaler Helfer zur Verfügung.
 - **Globale Hotkeys:** Steuere Mikrofon, Stummschaltung der Audioausgabe, Sprachverbindung und Clientfenster auch dann, wenn der Client nicht im Vordergrund ist.
 - **Sprachkanäle:** Doppelklick zum Beitreten als Kompatibilitätsfunktion für ältere for-web-Versionen; ab for-web 0.18.0 steht diese Funktion auch nativ zur Verfügung.
@@ -71,7 +73,7 @@ Die Community Edition für Stoat ist ein unabhängiges Community-Projekt von 31i
 
 ## English 🇬🇧
 
-**New in Stoat CE 1.2.0** · The client starts faster and switches more smoothly between official and self-hosted servers. It polls less often in the background and runs video diagnostics only during active streams.
+**New in Stoat CE 1.2.1** · Mute and deafen shortcuts work more reliably after rejoining a voice channel. Push-to-Talk and Push-to-Mute respect your chosen modifier keys. You can turn off the subtle switch sounds in the new CE settings.
 
 Stoat CE incorporates selected changes from Stoat Desktop 1.7.0 and uses Electron 45.8.2 with Chromium 156.0.8078.159.
 
@@ -85,7 +87,7 @@ Our project is designed primarily for gaming guilds, smaller clans, groups of fr
 - **Improved startup reliability:** Startup improvements reduce the occurrence of black or blank windows when connecting to self-hosted Stoat instances.
 - **Push-to-Talk and Push-to-Mute:** Hold a key to speak or temporarily mute your microphone. You can set the release delay from 0 to 500 ms.
 - **Voice controls:** Stoat CE detects your server’s for-web version. With 0.19.0 or later, you can choose between CE and native Stoat controls. Only one can be active at a time. CE controls also work with older versions.
-- **Sign-in and diagnostics:** You can save your email address separately for each server without saving your password. Use the system tray menu to clear the cache and open or delete local logs.
+- **Sign-in and diagnostics:** You can save your email address separately for each server without saving your password. Use CE settings in the system tray menu to clear the cache and open or delete local logs.
 - **Optional PTT helper:** An optional helper is available for certain games where standard keyboard input capture is restricted, for example by anti-cheat systems.
 - **Global hotkeys:** Control your microphone, deafen status, voice connection and client window even when the client is not in focus.
 - **Voice channel navigation:** Double-click to join as a compatibility feature for older for-web versions; for-web 0.18.0 and newer also offer this natively.
@@ -117,6 +119,16 @@ Based on the feedback received so far, Microsoft has raised no fundamental objec
 Community Edition for Stoat is an independent community project by 31i-bit and is not an official Stoat product. It is based on the open-source Stoat desktop client and is released under the AGPLv3 license. Source code is available for download with the corresponding release.
 
 
+
+## Versionsgeschichte / Version history
+
+| Version | Build | Deutsch | English |
+| --- | --- | --- | --- |
+| [1.2.1](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.2.1) · 2026-12-25 | 257 | Sprach-Hotkeys, PTT und PTM verbessert, CE-Einstellungen gebündelt | Improved voice shortcuts, PTT and PTM, with CE settings in one place |
+| [1.2.0](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.2.0) · 2026-12-19 | 242 | Schnellerer Start, flüssigere Serverwechsel und Wahl der Sprachsteuerung | Faster startup, smoother server switching and a choice of voice controls |
+| [1.1.0](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.1.0) · 2026-12-07 | 205 | H.264 und H.265 mit Hardwarebeschleunigung und echtes Video-Vollbild | Hardware-accelerated H.264 and H.265 and true fullscreen video |
+| [1.0.1](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.0.1) · 2026-11-29 | 170 | Sprachkanälen per Doppelklick oder Hotkey beitreten | Join voice channels with a double-click or hotkey |
+| [1.0.0](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.0.0) · 2026-11-18 | 163 / 164 | Serverauswahl, Push-to-Talk und globale Hotkeys für Windows | Server selection, Push-to-Talk and global Windows shortcuts |
 
 ## Screenshots / Bildschirmfotos
 ---

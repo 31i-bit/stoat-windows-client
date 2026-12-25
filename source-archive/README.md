@@ -1,8 +1,26 @@
 # Quellcodearchiv / Source archive
 
-Dieses Verzeichnis dokumentiert die Quellcodepakete vergangener Veröffentlichungen der **Community Edition für Stoat**. Die Dateien werden als GitHub-Release-Assets aufbewahrt, nicht doppelt in das Git-Repository kopiert. Die jeweiligen Release-Seiten bleiben erreichbar.
+Dieses Verzeichnis dokumentiert die Quellcodepakete öffentlicher Versionen der **Community Edition für Stoat**. Die Dateien werden als GitHub-Release-Assets aufbewahrt, nicht doppelt in das Git-Repository kopiert. Die jeweiligen Release-Seiten bleiben erreichbar.
 
 This index links the corresponding source packages for published Community Edition builds. Files remain attached to their GitHub releases rather than being duplicated in Git history.
+
+## [Community Edition v1.2.1](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.2.1) · 2026-12-25
+
+| Build | Quellcode / Source | SHA-256 |
+| --- | --- | --- |
+| #257 | [stoat-community-v1.2.1-build257-source.zip](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.2.1/stoat-community-v1.2.1-build257-source.zip) | [Prüfsumme / Checksum](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.2.1/stoat-community-v1.2.1-build257-source.zip.sha256) |
+
+## [Community Edition v1.2.0](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.2.0) · 2026-12-19
+
+| Build | Quellcode / Source | SHA-256 |
+| --- | --- | --- |
+| #242 | [stoat-community-v1.2.0-build242-source.zip](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.2.0/stoat-community-v1.2.0-build242-source.zip) | [Prüfsumme / Checksum](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.2.0/stoat-community-v1.2.0-build242-source.zip.sha256) |
+
+## [Community Edition v1.1.0](https://github.com/31i-bit/stoat-windows-client/releases/tag/community-v1.1.0) · 2026-12-07
+
+| Build | Quellcode / Source | SHA-256 |
+| --- | --- | --- |
+| #205 | [stoat-community-v1.1.0-build205-source.zip](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.1.0/stoat-community-v1.1.0-build205-source.zip) | [Prüfsumme / Checksum](https://github.com/31i-bit/stoat-windows-client/releases/download/community-v1.1.0/stoat-community-v1.1.0-build205-source.zip.sha256) |
 
 ## Community Edition v1.0.0
 
