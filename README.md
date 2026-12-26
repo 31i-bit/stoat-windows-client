@@ -1,4 +1,4 @@
-# 🐈‍⬛ Stoat CE
+# 🐈‍⬛ Stoat Community Client (Stoat CE)
 by 31i-bit
 
 **One client. Your server.**
@@ -49,7 +49,7 @@ Wähle für die Bildschirmfreigabe H.264 oder H.265 (HEVC). CE gibt den gewünsc
 
 Bei „H.264 GPU“ meldet WebRTC Hinweise auf Hardwarekodierung. „CPU“ steht für Softwarekodierung, „GPU/CPU“ für gemischten Betrieb bei mehreren aktiven Videostreams. Du kannst Simulcast abschalten, um nur eine Qualitätsstufe zu senden. Wer zuschaut, kann die Übertragung im echten Vollbild öffnen.
 
-Unser Projekt richtet sich in erster Linie an Gaming-Gilden, kleinere Clans, Freundeskreise und private Gemeinschaften, die Wert auf Datenschutz, Sicherheit und die Kontrolle über ihre eigene Kommunikationsinfrastruktur legen. Unser Ziel ist es, private Stoat-Instanzen unter Windows ebenso komfortabel nutzbar zu machen wie den offiziellen Stoat-Dienst. Ob zu Hause, auf einem gemieteten Server oder bei einem Hosting-Anbieter: Der CE Client steht allen Nutzern kostenlos zur Verfügung.
+Unser Projekt richtet sich in erster Linie an Gaming-Gilden, kleinere Clans, Freundeskreise und private Gemeinschaften, die Wert auf Datenschutz, Sicherheit und die Kontrolle über ihre eigene Kommunikationsinfrastruktur legen. Unser Ziel ist es, private Stoat-Instanzen unter Windows ebenso komfortabel nutzbar zu machen wie den offiziellen Stoat-Dienst. Ob zu Hause, auf einem gemieteten Server oder bei einem Hosting-Anbieter: Stoat CE steht allen Nutzern kostenlos zur Verfügung.
 
 ### Funktionen und Verbesserungen in Stoat CE
 
@@ -72,13 +72,13 @@ Unser Projekt richtet sich in erster Linie an Gaming-Gilden, kleinere Clans, Fre
 
 ### Keine Serveränderungen erforderlich
 
-Alle zusätzlichen Desktop-Funktionen sind direkt im CE Client integriert und arbeiten unabhängig vom Server-Backend. Das vom jeweiligen Server bereitgestellte Web-Frontend bleibt unverändert. Änderungen am Server-Backend oder zusätzliche Serverkomponenten sind nicht erforderlich.
+Alle zusätzlichen Desktop-Funktionen sind direkt in Stoat CE integriert und arbeiten unabhängig vom Server-Backend. Das vom jeweiligen Server bereitgestellte Web-Frontend bleibt unverändert. Änderungen am Server-Backend oder zusätzliche Serverkomponenten sind nicht erforderlich.
 
 Windows 10 und 11 (64 Bit). Eine Linux-Version ist in Vorbereitung.
 
 ### Optionaler PTT-Helfer
 
-Der CE Client bietet einen separaten, optionalen PTT-Helfer, um Tastatureingaben auch in Spielen mit besonderen Anforderungen an die Eingabeerfassung zuverlässig zu erkennen. Er läuft nur, wenn du ihn ausdrücklich aktivierst und PTT oder PTM nutzt, und kann erhöhte Windows-Berechtigungen benötigen. Der CE Client ist auch ohne Helper vollständig nutzbar.
+Stoat CE bietet einen separaten, optionalen PTT-Helfer, um Tastatureingaben auch in Spielen mit besonderen Anforderungen an die Eingabeerfassung zuverlässig zu erkennen. Er läuft nur, wenn du ihn ausdrücklich aktivierst und PTT oder PTM nutzt, und kann erhöhte Windows-Berechtigungen benötigen. Stoat CE ist auch ohne Helper vollständig nutzbar.
 
 ### Windows-Sicherheit
 
@@ -86,7 +86,7 @@ Microsoft hat nach der bisherigen Rückmeldung keine grundsätzlichen Einwände 
 
 ### Über das Projekt
 
-Die Community Edition für Stoat ist ein unabhängiges Community-Projekt von 31i-bit und kein offizielles Produkt von Stoat. Das Projekt basiert auf dem Open-Source-Desktop-Client von Stoat und wird unter der AGPLv3 veröffentlicht. Der Quellcode steht im jeweiligen Release zum Download bereit.
+Der Stoat Community Client ist ein unabhängiges Community-Projekt von 31i-bit und kein offizielles Produkt von Stoat. Das Projekt basiert auf dem Open-Source-Desktop-Client von Stoat und wird unter der AGPLv3 veröffentlicht. Der Quellcode steht im jeweiligen Release zum Download bereit.
 
 
 ## English 🇬🇧
@@ -115,7 +115,7 @@ Choose H.264 or H.265 (HEVC) for screen sharing. CE passes your choice to LiveKi
 
 “H.264 GPU” means WebRTC statistics suggest hardware encoding. “CPU” indicates software encoding and “GPU/CPU” indicates a mix across active video streams. Turn off simulcast to send a single quality level. Viewers can watch in true fullscreen.
 
-Our project is designed primarily for gaming guilds, smaller clans, groups of friends and private communities that value privacy, security and control over their own communication infrastructure. Our goal is to make private Stoat instances as convenient to use on Windows as the official Stoat service. Whether hosted at home, on a rented server or by a hosting provider, the CE Client is available to everyone free of charge.
+Our project is designed primarily for gaming guilds, smaller clans, groups of friends and private communities that value privacy, security and control over their own communication infrastructure. Our goal is to make private Stoat instances as convenient to use on Windows as the official Stoat service. Whether hosted at home, on a rented server or by a hosting provider, Stoat CE is available to everyone free of charge.
 
 ### Features and improvements in Stoat CE
 
@@ -138,13 +138,13 @@ Our project is designed primarily for gaming guilds, smaller clans, groups of fr
 
 ### No server modifications required
 
-All additional desktop features are integrated directly into the CE Client and operate independently of the server backend. The web frontend provided by the respective server remains unchanged. No modifications to the server backend or additional server components are required.
+All additional desktop features are integrated directly into Stoat CE and operate independently of the server backend. The web frontend provided by the respective server remains unchanged. No modifications to the server backend or additional server components are required.
 
 Windows 10 and 11 (64-bit). A Linux version is in preparation.
 
 ### Optional PTT helper
 
-The CE Client includes a separate, optional PTT helper designed to reliably capture keyboard input in games with special input capture requirements. It runs only when explicitly enabled and needed for PTT or PTM. It may require elevated Windows permissions. The CE Client remains fully usable without the helper.
+Stoat CE includes a separate, optional PTT helper designed to reliably capture keyboard input in games with special input capture requirements. It runs only when explicitly enabled and needed for PTT or PTM. It may require elevated Windows permissions. Stoat CE remains fully usable without the helper.
 
 ### Windows security
 
@@ -152,7 +152,7 @@ Based on the feedback received so far, Microsoft has raised no fundamental objec
 
 ### About the project
 
-Community Edition for Stoat is an independent community project by 31i-bit and is not an official Stoat product. It is based on the open-source Stoat desktop client and is released under the AGPLv3 license. Source code is available for download with the corresponding release.
+Stoat Community Client is an independent community project by 31i-bit and is not an official Stoat product. It is based on the open-source Stoat desktop client and is released under the AGPLv3 license. Source code is available for download with the corresponding release.
 
 
 
