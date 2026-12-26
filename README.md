@@ -25,11 +25,29 @@ by 31i-bit
 
 ## Deutsch 🇩🇪
 
+Wechsle zwischen dem offiziellen Stoat-Dienst und deinem eigenen Server. Steuere den Sprachchat, während dein Spiel im Vordergrund bleibt, und teile deinen Bildschirm mit H.264 oder H.265.
+
 **Neu in Stoat CE 1.2.1** · Auch nach dem erneuten Beitritt zum Sprachkanal reagieren die Hotkeys für Mikrofon und Kopfhörer zuverlässiger. Push-to-Talk und Push-to-Mute beachten die gewählten Zusatztasten. In den neuen CE-Einstellungen kannst du die leisen Schaltertöne abschalten.
 
 Stoat CE übernimmt ausgewählte Änderungen aus Stoat Desktop 1.7.0 und nutzt Electron 45.8.2 mit Chromium 156.0.8078.159.
 
-Die Community Edition für Stoat (CE Client) ist ein unabhängiger, kostenloser und quelloffener Desktop-Client, der die Nutzung von Stoat unter Windows komfortabler, flexibler und zuverlässiger macht. Ob offizieller Dienst oder private Instanz: Der CE Client bewahrt die vertraute Bedienung und ergänzt sie um zusätzliche Desktop-Funktionen und Verbesserungen.
+Stoat CE ist ein eigenständiges, kostenloses Open-Source-Projekt auf Basis von Stoat Desktop. Wir übernehmen ausgewählte Änderungen aus dem Original und entwickeln Serverwahl, Sprachsteuerung und Videoübertragung für Windows gezielt weiter.
+
+### Deine CPU hat schon genug zu tun
+
+Wenn du deiner Gilde einen Bosskampf zeigst, muss der Rechner jedes Bild für die Übertragung komprimieren. Übernimmt die CPU diese Arbeit, konkurriert der Stream mit dem Spiel um Rechenzeit. Bei einem CPU-lastigen Spiel kann das als Ruckeln spürbar werden.
+
+**Warum der Schalter allein nicht reicht**
+
+Stoat Desktop lässt bei eingeschalteter Hardwarebeschleunigung die Wahl des Encoders weitgehend LiveKit und Chromium. Wird etwa VP8 ausgehandelt und kann deine Grafikkarte VP8 nur abspielen, übernimmt die CPU das Kodieren. Die Benutzeroberfläche kann dabei längst auf der GPU laufen.
+
+**So nutzt Stoat CE deine Grafikkarte**
+
+Wähle für die Bildschirmfreigabe H.264 oder H.265 (HEVC). CE gibt den gewünschten Codec an LiveKit weiter und bevorzugt bei H.264 geeignete Profile für den Hardwareencoder. Unterstützen Grafikkarte, Treiber und Gegenstelle die Kombination, kann die spezielle Videoeinheit der GPU die CPU entlasten.
+
+**Was die Anzeige verrät**
+
+Bei „H.264 GPU“ meldet WebRTC Hinweise auf Hardwarekodierung. „CPU“ steht für Softwarekodierung, „GPU/CPU“ für gemischten Betrieb bei mehreren aktiven Videostreams. Du kannst Simulcast abschalten, um nur eine Qualitätsstufe zu senden. Wer zuschaut, kann die Übertragung im echten Vollbild öffnen.
 
 Unser Projekt richtet sich in erster Linie an Gaming-Gilden, kleinere Clans, Freundeskreise und private Gemeinschaften, die Wert auf Datenschutz, Sicherheit und die Kontrolle über ihre eigene Kommunikationsinfrastruktur legen. Unser Ziel ist es, private Stoat-Instanzen unter Windows ebenso komfortabel nutzbar zu machen wie den offiziellen Stoat-Dienst. Ob zu Hause, auf einem gemieteten Server oder bei einem Hosting-Anbieter: Der CE Client steht allen Nutzern kostenlos zur Verfügung.
 
@@ -73,11 +91,29 @@ Die Community Edition für Stoat ist ein unabhängiges Community-Projekt von 31i
 
 ## English 🇬🇧
 
+Switch between the official Stoat service and your own server. Control voice chat without leaving your game and share your screen in H.264 or H.265.
+
 **New in Stoat CE 1.2.1** · Mute and deafen shortcuts work more reliably after rejoining a voice channel. Push-to-Talk and Push-to-Mute respect your chosen modifier keys. You can turn off the subtle switch sounds in the new CE settings.
 
 Stoat CE incorporates selected changes from Stoat Desktop 1.7.0 and uses Electron 45.8.2 with Chromium 156.0.8078.159.
 
-Community Edition for Stoat (CE Client) is an independent, free and open-source desktop client designed to make using Stoat on Windows more comfortable, flexible and reliable. Whether you use the official service or your own private instance, the CE Client preserves the familiar experience while adding desktop features and usability improvements.
+Stoat CE is a free, independent open-source project based on Stoat Desktop. We incorporate selected upstream changes and develop server selection, voice controls and video streaming for Windows.
+
+### Give your game more CPU time
+
+When you stream a boss fight to your guild, every frame needs encoding. If the CPU handles that work, the stream competes with your game for processing time. In a CPU-heavy game, you may notice stutter.
+
+**Why the switch alone isn’t enough**
+
+With hardware acceleration on, Stoat Desktop still leaves encoder selection largely to LiveKit and Chromium. If they negotiate VP8 and your graphics card can only decode it, the CPU does the encoding. The interface may already be running on the GPU.
+
+**How Stoat CE uses your graphics card**
+
+Choose H.264 or H.265 (HEVC) for screen sharing. CE passes your choice to LiveKit and prioritizes hardware-friendly profiles for H.264. If your graphics card, driver and receiving device support the combination, the GPU’s dedicated video engine can take work off the CPU.
+
+**Read the encoder indicator**
+
+“H.264 GPU” means WebRTC statistics suggest hardware encoding. “CPU” indicates software encoding and “GPU/CPU” indicates a mix across active video streams. Turn off simulcast to send a single quality level. Viewers can watch in true fullscreen.
 
 Our project is designed primarily for gaming guilds, smaller clans, groups of friends and private communities that value privacy, security and control over their own communication infrastructure. Our goal is to make private Stoat instances as convenient to use on Windows as the official Stoat service. Whether hosted at home, on a rented server or by a hosting provider, the CE Client is available to everyone free of charge.
 
